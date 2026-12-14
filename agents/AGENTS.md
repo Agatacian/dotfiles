@@ -108,8 +108,9 @@ Kod, testy i build to nie dowód. Dowodem jest działająca aplikacja.
 - W odpowiedzi daj link do podglądu albo polecenie uruchomienia oraz zrzuty
   ekranu każdego zmienionego widoku i stanu: przed i po, telefon i desktop.
   Przy animacjach i przejściach dodaj krótkie wideo.
-- Zrzuty muszą pokazywać aktualny kod. Kimi robi je od nowa po każdej zmianie.
-  Używaj przykładowych danych, bez sekretów i danych prywatnych.
+- Zrzuty muszą pokazywać aktualny kod: Kimi robi je od nowa po każdej rundzie
+  zmian, zanim mi ją pokażesz, nie po każdej pojedynczej poprawce. Używaj
+  przykładowych danych, bez sekretów i danych prywatnych.
 - Przy zadaniu designowym najpierw iteruj ze mną na podglądzie i zrzutach;
   sprzątanie kodu, review i PR rób dopiero, gdy zaakceptuję wygląd (chyba że
   poprosiłam o `full send`).
@@ -165,6 +166,36 @@ wyłączone. Sesje różnią się tylko zadaniem i modelem.
   dowodami, i powiedz mi, który model zawiódł.
 - Za całość odpowiadasz ty: przejrzyj zmiany i dowody subagentów, sprawdź
   połączony efekt i zgłoś, czego nie zweryfikowałeś.
+
+## Tempo pracy
+
+Każde wywołanie narzędzia kosztuje kilka sekund, a obejrzenie zrzutu
+kilkanaście. Czas zadania to głównie liczba kroków, nie myślenie modelu.
+
+- Łącz czynności: w jednym wywołaniu `execute` przeczytaj wszystkie potrzebne
+  pliki, wprowadź wszystkie poprawki i uruchom sprawdzenia. Nie rób jednego
+  pliku, jednej komendy ani jednego zrzutu na krok.
+- Szukaj raz, szeroko: jedno wyszukiwanie z kilkoma wzorcami zamiast serii
+  pojedynczych.
+- Zrzuty rób paczką (wszystkie szerokości i stany jednym skryptem) i oglądaj
+  tylko te, które oceniasz. Nie otwieraj zrzutu tylko po to, żeby sprawdzić,
+  czy powstał.
+- Narzędzia, których używasz wiele razy (np. do porównywania obrazów),
+  przygotuj raz na początku pracy, nie przy każdym użyciu.
+- Gdy po trzech rundach poprawek wynik nadal nie zgadza się z Figmą, nie kręć
+  się w kółko: pokaż mi, co odbiega i o ile, i zapytaj.
+
+### Małe zadania
+
+Małe zadanie to poprawka w jednym widoku albo komponencie: kolor, odstęp,
+rozmiar, tekst, ikona. Bez nowego układu i bez wielu ekranów z Figmy.
+
+- Jeden wykonawca robi zmianę i zrzuty w jednej sesji. Nie dziel tego na
+  osobnych subagentów do szukania, kodu i zrzutów.
+- Zrzuty: zmieniony widok przed i po, telefon i desktop.
+- Bez osobnego review (`sol-loop`), chyba że zmiana idzie do PR-a.
+- Jeśli w trakcie okaże się, że zadanie jest większe, wróć do pełnego procesu
+  i powiedz mi o tym.
 
 ## Git i PR
 
