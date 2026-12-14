@@ -174,7 +174,9 @@ kilkanaście. Czas zadania to głównie liczba kroków, nie myślenie modelu.
 
 - Łącz czynności: w jednym wywołaniu `execute` przeczytaj wszystkie potrzebne
   pliki, wprowadź wszystkie poprawki i uruchom sprawdzenia. Nie rób jednego
-  pliku, jednej komendy ani jednego zrzutu na krok.
+  pliku, jednej komendy ani jednego zrzutu na krok. Nową paczkę zaczynaj
+  dopiero, gdy następny krok zależy od wyniku albo od mojej decyzji (np.
+  rozbieżność z `DESIGN.md`).
 - Szukaj raz, szeroko: jedno wyszukiwanie z kilkoma wzorcami zamiast serii
   pojedynczych.
 - Zrzuty rób paczką (wszystkie szerokości i stany jednym skryptem) i oglądaj
@@ -190,9 +192,11 @@ kilkanaście. Czas zadania to głównie liczba kroków, nie myślenie modelu.
 Małe zadanie to poprawka w jednym widoku albo komponencie: kolor, odstęp,
 rozmiar, tekst, ikona. Bez nowego układu i bez wielu ekranów z Figmy.
 
-- Jeden wykonawca robi zmianę i zrzuty w jednej sesji. Nie dziel tego na
-  osobnych subagentów do szukania, kodu i zrzutów.
-- Zrzuty: zmieniony widok przed i po, telefon i desktop.
+- Jeden wykonawca (Kimi) sam szuka w kodzie, robi zmianę i zrzuty w jednej
+  sesji. Nie dziel tego na osobnych subagentów do szukania, kodu i zrzutów.
+  Opus dalej ocenia zrzuty.
+- Zrzuty: co najmniej zmieniony widok przed i po, telefon i desktop. Zmienione
+  stany i szerokości z Figmy pokazuj jak zawsze; motywy sprawdzaj jak zawsze.
 - Bez osobnego review (`sol-loop`), chyba że zmiana idzie do PR-a.
 - Jeśli w trakcie okaże się, że zadanie jest większe, wróć do pełnego procesu
   i powiedz mi o tym.
