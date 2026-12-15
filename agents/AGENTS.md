@@ -169,8 +169,8 @@ wyłączone. Sesje różnią się tylko zadaniem i modelem.
 
 ## Tempo pracy
 
-Każde wywołanie narzędzia kosztuje kilka sekund, a obejrzenie zrzutu
-kilkanaście. Czas zadania to głównie liczba kroków, nie myślenie modelu.
+Każdy krok to osobne wywołanie modelu i narzędzia, więc czas zadania rośnie
+przede wszystkim z liczbą kroków.
 
 - Łącz czynności: w jednym wywołaniu `execute` przeczytaj wszystkie potrzebne
   pliki, wprowadź wszystkie poprawki i uruchom sprawdzenia. Nie rób jednego
