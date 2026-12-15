@@ -182,8 +182,9 @@ przede wszystkim z liczbą kroków.
 - Zrzuty rób paczką (wszystkie szerokości i stany jednym skryptem) i oglądaj
   tylko te, które oceniasz. Nie otwieraj zrzutu tylko po to, żeby sprawdzić,
   czy powstał.
-- Narzędzia, których używasz wiele razy (np. do porównywania obrazów),
-  przygotuj raz na początku pracy, nie przy każdym użyciu.
+- Narzędzia, których używasz wiele razy, przygotuj raz na początku pracy, nie
+  przy każdym użyciu. ImageMagick (`magick`) do porównywania zrzutów jest już
+  zainstalowany w sandboxach; nie uruchamiaj go przez `nix shell`.
 - Gdy po trzech rundach poprawek wynik nadal nie zgadza się z Figmą, nie kręć
   się w kółko: pokaż mi, co odbiega i o ile, i zapytaj.
 
