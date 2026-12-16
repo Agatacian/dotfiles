@@ -20,6 +20,9 @@
   };
   news.display = "silent";
 
+  # Agents compare screenshots with `magick`, so install it instead of using `nix shell` each time.
+  home.packages = [ pkgs.imagemagick ];
+
   home.file.".agents/skills" = {
     source = ../agents/skills;
     recursive = true;

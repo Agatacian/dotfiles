@@ -8,6 +8,7 @@ OpenCode instructions and skills, applied with Home Manager.
   every session and subagent; the built-in agents are disabled.
 - `agents/skills/` → `~/.agents/skills/`: `full-send` and the skills it uses
   (`sol-loop`, `babysit-pr`, `leaving-pr-comments`).
+- ImageMagick, so agents can compare screenshots with `magick` without `nix shell`.
 
 Apply as the current user:
 
