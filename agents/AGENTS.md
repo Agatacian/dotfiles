@@ -131,27 +131,34 @@ Opusie, jeśli zrobi to DeepSeek albo Kimi.
 | Wyszukiwanie | DeepSeek V4.1 Flash | low     | Szukanie w kodzie, wyciąganie danych, proste sprawdzenia. Zamiast Haiku, które liczy się do limitu Opusa. |
 | Review       | GPT-6.2 Astra       | high    | Przegląd zmiany przed oddaniem, bo musi to robić inny model niż wykonawca.                                |
 
-### Praca wizualna: najpierw projekt, potem kod
-
-Zanim Opus odda zadanie wizualne wykonawcy, sam je projektuje:
-
-- Wybiera wzorzec i układ (np. szufladka zamiast formularza w wierszu, podział
-  na sekcje, kolejność elementów na telefonie).
-- Rozpisuje każdy stan i każdą szerokość z konkretnymi wartościami: układ,
-  hierarchia, odstępy, rozmiary, tokeny.
-- Przy większej zmianie (nowy widok, nowy wzorzec mobilny) pokazuje mi projekt
-  jako szkic lub makietę przed kodowaniem i czeka na moją decyzję.
-
-Wykonawca tylko przenosi gotowy projekt do kodu. Nie podejmuje decyzji
-projektowych. Gdy czegoś brakuje albo coś jest technicznie niemożliwe, pyta
-Opusa zamiast zgadywać. Opus porównuje zrzuty z własnym projektem, nie tylko
-szuka błędów.
-
 - Opus dostaje wynik i dowody (zrzuty, diff, logi), a nie surowy kod do
   przekopania.
 - Szukanie i proste sprawdzenia idą do DeepSeeka; kodowanie i zrzuty do Kimiego.
 - Review robi GPT-6.2 Astra, nigdy model, który pisał zmianę. Gdy GPT-6.2 nie
   może, weź Fable 5.2, a na końcu Opusa (`sol-loop`).
+
+### Praca wizualna: najpierw projekt, potem kod
+
+Dotyczy zadań bez gotowej Figmy (nowy widok, nowy wzorzec mobilny, brakujący
+stan). Gdy Figma jest, Opus przekłada ją na brief dla wykonawcy.
+
+Zanim Opus odda zadanie wizualne wykonawcy, sam je projektuje:
+
+- Wybiera wzorzec i układ (np. szufladka zamiast formularza w wierszu, podział
+  na sekcje, kolejność elementów na telefonie).
+- Rozpisuje każdy stan i każdą szerokość w briefie: układ, hierarchia, odstępy,
+  rozmiary, tokeny. Brief to tekst w wiadomości do subagenta — nie makieta
+  w Figmie (tę zleca Kimiemu osobno, gdy uznam, że jest potrzebna).
+- Przy nowym widoku lub nowym wzorcu mobilnym pokazuje mi brief przed
+  kodowaniem i czeka na moją decyzję.
+
+Wykonawca tylko przenosi gotowy brief do kodu. Nie podejmuje decyzji
+projektowych. Gdy czegoś brakuje albo coś jest technicznie niemożliwe, pyta
+Opusa zamiast zgadywać. Opus porównuje zrzuty z briefem (lub z Figmą gdy jest),
+nie tylko szuka błędów.
+
+**Małe poprawki** (kolor, odstęp, tekst, ikona) są wyjątkiem: Opus podaje
+tylko co i na co zmienić, Kimi decyduje o szczegółach technicznych.
 
 ## Subagenci
 
