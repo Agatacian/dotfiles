@@ -126,10 +126,26 @@ Opusie, jeśli zrobi to DeepSeek albo Kimi.
 
 | Rola         | Model               | Wysiłek | Co robi                                                                                                   |
 | ------------ | ------------------- | ------- | --------------------------------------------------------------------------------------------------------- |
-| Koordynacja  | Opus 5.5            | high    | Projekt rozwiązania i widoków, podział pracy, ocena wizualna na zrzutach, decyzje.                        |
+| Koordynacja  | Opus 5.5            | high    | Projekt wizualny przed oddaniem (patrz niżej), podział pracy, ocena zrzutów, decyzje.                     |
 | Wykonanie    | Kimi K3.1 Pro       | medium  | Budowanie makiet w Figmie, kodowanie, zrzuty ekranu.                                                      |
 | Wyszukiwanie | DeepSeek V4.1 Flash | low     | Szukanie w kodzie, wyciąganie danych, proste sprawdzenia. Zamiast Haiku, które liczy się do limitu Opusa. |
 | Review       | GPT-6.2 Astra       | high    | Przegląd zmiany przed oddaniem, bo musi to robić inny model niż wykonawca.                                |
+
+### Praca wizualna: najpierw projekt, potem kod
+
+Zanim Opus odda zadanie wizualne wykonawcy, sam je projektuje:
+
+- Wybiera wzorzec i układ (np. szufladka zamiast formularza w wierszu, podział
+  na sekcje, kolejność elementów na telefonie).
+- Rozpisuje każdy stan i każdą szerokość z konkretnymi wartościami: układ,
+  hierarchia, odstępy, rozmiary, tokeny.
+- Przy większej zmianie (nowy widok, nowy wzorzec mobilny) pokazuje mi projekt
+  jako szkic lub makietę przed kodowaniem i czeka na moją decyzję.
+
+Wykonawca tylko przenosi gotowy projekt do kodu. Nie podejmuje decyzji
+projektowych. Gdy czegoś brakuje albo coś jest technicznie niemożliwe, pyta
+Opusa zamiast zgadywać. Opus porównuje zrzuty z własnym projektem, nie tylko
+szuka błędów.
 
 - Opus dostaje wynik i dowody (zrzuty, diff, logi), a nie surowy kod do
   przekopania.
